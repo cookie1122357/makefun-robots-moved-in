@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 JOKE = (
-    "The robots didn't seize power; our vacuum just started leaving "
-    "passive-aggressive notes about the crumbs, the fridge judges "
-    "leftovers, and now I ask the kettle for permission to make tea."
+    "The robots never seized power — the vacuum just started naming "
+    "the crumbs, the fridge dates my leftovers out loud, and I now "
+    "ask the kettle's permission to make tea."
 )
 MAX_CHARS = 240
 
